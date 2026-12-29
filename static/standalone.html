@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline'; img-src data:; media-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>@@TITLE@@ · OpenTutor 离线课堂</title>
+<style>@@STYLE@@
+.portable #circle,.portable #teachback,.portable #try-retell,.portable #ask,.portable #share,.portable .class-identity a:first-child,.portable .class-identity .v-line,.portable .summary-page a{display:none!important}
+.portable .summary-page .actions{justify-content:flex-start}
+#about-text{padding:18px;max-height:64vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+</style></head>
+<body class="portable">
+<div id="app"><p class="opening">正在打开离线课堂，请使用最新的 Edge 或 Chrome。</p></div>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<div id="alerts" aria-live="polite"></div>
+<template id="license">@@LICENSE@@</template>
+<script type="application/json" id="ot-file">@@DATA@@</script>
+<script>@@JS@@</script>
+</body></html>
